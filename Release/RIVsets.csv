@@ -1,0 +1,141 @@
+﻿# Real Inside View
+# Configuration File
+#
+# A Script by Slyde(Cachinho)
+#
+# Don't modify this file otherwise the script will not work properly
+# Use it at your own risk
+#
+# Create your line following the next exemple. Just add a # before if you want it to be ignored
+# Avoid all kind of spaces special characteres (Only _ allowed on name)
+# Name,HashCode,RevNeedle,SpeedNeedle,SteeringWheel,Multiplier,Misc
+Rom,-1932515764,9,9,4,0.0095,9
+Esperanto,-276900515,9,9,5,0.0095,9
+Stalion,1923400478,9,9,2,0.0095,9
+Buccaneer,-682211828,9,9,2,0.0095,9
+Police,2046537925,9,9,5,0.0095,9
+Police2,-1627000575,9,9,5,0.0095,9
+Vigero,-825837129,9,9,2,0.0095,9
+Vigero2,-1758379524,9,9,2,0.0095,9
+Dukes,723973206,9,9,2,0.0095,9
+Manana,-2124201592,9,9,2,0.0095,9
+Sabre,-449022887,9,9,2,0.0095,9
+Sabre2,1264386590,9,9,2,0.0095,9
+SabreGT,-1685021548,9,9,2,0.0095,9
+Taxi,-956048545,9,9,5,0.0095,9
+Taxi2,1208856469,9,9,5,0.0095,9
+Emperor,-685276541,9,9,5,0.0095,9
+Emperor2,-1883002148,9,9,5,0.0095,9
+Rancher,1390084576,9,9,2,0.0095,9
+Ruiner,-227741703,9,9,2,0.0095,9
+Merit,-1260881538,9,9,5,0.0095,9
+Faction,-2119578145,9,9,2,0.0095,9
+Burrito,-1346687836,9,9,5,0.0095,9
+Burrito2,-907477130,9,9,5,0.0095,9
+Bobcat,1075851868,9,9,2,0.0095,9
+Marbella,1304597482,9,9,5,0.0095,9
+Virgo,-498054846,9,9,2,0.0095,9
+FBI,1127131465,9,9,5,0.0095,9
+Admiral,1264341792,9,9,5,0.0095,9
+Airtug,1560980623,9,9,5,0.0095,9
+Ambulance,1171614426,9,9,5,0.0095,9
+Banshee,-1041692462,9,9,2,0.0095,9
+Benson,2053223216,9,9,5,0.0095,9
+Biff,850991848,9,9,5,0.0095,9
+Blista,-344943009,9,9,2,0.0095,9
+Boxville,-1987130134,9,9,5,0.0095,9
+Bus,-713569950,9,9,5,0.0095,9
+Cabby,1884962369,9,9,5,0.0095,9
+Cavalcade,2006918058,9,9,5,0.0095,9
+Chavos,-67282078,9,9,5,0.0095,9
+Cognoscenti,-2030171296,9,9,5,0.0095,9
+Comet,1063483177,9,9,2,0.0095,9
+Coquette,108773431,9,9,2,0.0095,9
+DF8,162883121,9,9,5,0.0095,9
+Dilettante,-1130810103,9,9,5,0.0095,9
+Peyote,1830407356,9,9,2,0.0095,9
+Minivan,-310465116,9,9,5,0.0095,9
+E109,-1971955454,9,9,2,0.0095,9
+Feltzer,-1097828879,9,9,2,0.0095,9
+Feroci,974744810,9,9,5,0.0095,9
+Feroci2,1026055242,9,9,5,0.0095,9
+Phantom,-2137348917,9,9,2,0.0095,9
+Pinnacle,131140572,9,9,5,0.0095,9
+PMP600,1376298265,9,9,5,0.0095,9
+Patriot,-808457413,9,9,5,0.0095,9
+Polpatriot,-350085182,9,9,5,0.0095,9
+Firetruk,1938952078,9,9,5,0.0095,9
+Flatbed,1353720154,9,9,5,0.0095,9
+Forklift,1491375716,9,9,5,0.0095,9
+Fortune,627033353,9,9,2,0.0095,9
+Futo,2016857647,9,9,2,0.0095,9
+Fxt,675415136,9,9,5,0.0095,9
+Habanero,884422927,9,9,5,0.0095,9
+Hakumai,-341892653,9,9,5,0.0095,9
+Huntley,486987393,9,9,5,0.0095,9
+Infernus,418536135,9,9,4,0.0095,9
+Ingot,-1289722222,9,9,5,0.0095,9
+Intruder,886934177,9,9,5,0.0095,9
+Landstalker,1269098716,9,9,5,0.0095,9
+Lokus,-37030056,9,9,5,0.0095,9
+Perennial,-2077743597,9,9,5,0.0095,9
+Perennial2,-1590284256,9,9,5,0.0095,9
+Willard,1937616578,9,9,5,0.0095,9
+Moonbeam,525509695,9,9,5,0.0095,9
+Mrtasty,583100975,9,9,5,0.0095,9
+Mule,904750859,9,9,5,0.0095,9
+Noose,148777611,9,9,5,0.0095,9
+Nstockade,1911513875,9,9,5,0.0095,9
+Oracle,1348744438,9,9,5,0.0095,9
+Packer,569305213,9,9,5,0.0095,9
+Pony,-119658072,9,9,5,0.0095,9
+Premier,-1883869285,9,9,5,0.0095,9
+Pres,-1962071130,9,9,5,0.0095,9
+Primo,-1150599089,9,9,5,0.0095,9
+Pstockade,-1900572838,9,9,5,0.0095,9
+Rebla,83136452,9,9,5,0.0095,9
+Ripley,-845979911,9,9,5,0.0095,9
+Romero,627094268,9,9,4,0.0095,9
+Schafter,-322343873,9,9,4,0.0095,9
+Sentinel,1349725314,9,9,2,0.0095,9
+Solair,1344573448,9,9,5,0.0095,9
+Speedo,-810318068,9,9,5,0.0095,9
+Sultan,970598228,9,9,5,0.0095,9
+Sultanrs,-295689028,9,9,5,0.0095,9
+Supergt,1821991593,9,9,2,0.0095,9
+Steed,1677715180,9,9,5,0.0095,9
+Stockade,1747439474,9,9,5,0.0095,9
+Stratum,1723137093,9,9,5,0.0095,9
+Stretch,-1961627517,9,9,5,0.0095,9
+Trash,1917016601,9,9,4,0.0095,9
+Turismo,-1896659641,9,9,2,0.0095,9
+Uranus,1534326199,9,9,2,0.0095,9
+Vincent,-583281407,9,9,4,0.0095,9
+Voodoo,2006667053,9,9,2,0.0095,9
+Washington,1777363799,9,9,4,0.0095,9
+Yankee,-1099960214,9,9,5,0.0095,9
+#
+#
+# Notes:
+#		Name: Give a name to your line to organise your file and help you out.
+#		HashCode: The reference of the car to which is destinated the line.
+#			Go Ingame tap "N". A number will appear in the top left corner of the screen.
+#			Write it down here. Be careful to copy all the number and the numbers can be
+#			positif or negatif so don't forget to copy the "-" if the number is negatif.
+#		RevNeedle: See below. 
+#		SpeedNeedle: See below.
+#		SteeringWheel: See below.
+#		Multiplier: It's used to match the current car speed and the needle's angle on the dash board.
+#			Number is a float (eg: 0.0095).
+#		
+# Doors Available (for needles and Steering Wheel):
+#         0 - Left front door
+#         1 - Right front door
+#         2 - Left rear door
+#         3 - Right rear door
+#         4 - Hood
+#         5 - Trunk
+#		  9 - None
+#
+# Copyright @ Slyde(Cachinho) 2012
+# Big Thanks to Threep for his precious help on this.

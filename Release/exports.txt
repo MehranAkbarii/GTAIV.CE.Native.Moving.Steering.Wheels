@@ -1,0 +1,181 @@
+Microsoft (R) COFF/PE Dumper Version 14.52.37029.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file ScriptHook.dll
+
+File Type: DLL
+
+  Section contains the following exports for ScriptHook.dll
+
+    00000000 characteristics
+    4C004939 time date stamp Sat May 29 02:22:41 2010
+        0.00 version
+           1 ordinal base
+         154 number of functions
+         154 number of names
+
+    ordinal hint RVA      name
+
+          1    0 00001300 ??0GenericLogger@@QAE@ABV0@@Z
+          2    1 00001220 ??0GenericLogger@@QAE@XZ
+          3    2 000016D0 ??0GtaThread@IV@@QAE@ABV01@@Z
+          4    3 000016C0 ??0GtaThread@IV@@QAE@XZ
+          5    4 00001030 ??0IConfig@@QAE@ABV0@@Z
+          6    5 00001020 ??0IConfig@@QAE@XZ
+          7    6 000010B0 ??0IConfigService@@QAE@ABV0@@Z
+          8    7 000010A0 ??0IConfigService@@QAE@XZ
+          9    8 000013F0 ??0ID3DDeviceHook@@QAE@ABV0@@Z
+         10    9 000013E0 ??0ID3DDeviceHook@@QAE@XZ
+         11    A 00001420 ??0ID3DHookService@@QAE@ABV0@@Z
+         12    B 00001410 ??0ID3DHookService@@QAE@XZ
+         13    C 000029E0 ??0IKeyboardHookHandler@@QAE@ABV0@@Z
+         14    D 000029D0 ??0IKeyboardHookHandler@@QAE@XZ
+         15    E 00002A10 ??0IKeyboardHookService@@QAE@ABV0@@Z
+         16    F 000029F0 ??0IKeyboardHookService@@QAE@XZ
+         17   10 00002940 ??0IMenu@@QAE@ABV0@@Z
+         18   11 00002930 ??0IMenu@@QAE@XZ
+         19   12 000028E0 ??0IMenuHandler@@QAE@ABV0@@Z
+         20   13 000028D0 ??0IMenuHandler@@QAE@XZ
+         21   14 00002860 ??0IMenuRender@@QAE@ABV0@@Z
+         22   15 00002850 ??0IMenuRender@@QAE@XZ
+         23   16 000029C0 ??0IMenuService@@QAE@ABV0@@Z
+         24   17 000029B0 ??0IMenuService@@QAE@XZ
+         25   18 00001010 ??0IService@@QAE@ABV0@@Z
+         26   19 00001000 ??0IService@@QAE@XZ
+         27   1A 000158E0 ??0NativeFiberThread@@QAE@ABV0@@Z
+         28   1B 000159E0 ??0NativeFiberThread@@QAE@XZ
+         29   1C 00013630 ??0NativeThread@@QAE@ABV0@@Z
+         30   1D 00015DE0 ??0NativeThread@@QAE@XZ
+         31   1E 00002A20 ??0ScriptThread@@QAE@ABV0@@Z
+         32   1F 0001AA50 ??0ScriptThread@@QAE@XZ
+         33   20 000015D0 ??0scrThread@rage@@QAE@ABV01@@Z
+         34   21 000015C0 ??0scrThread@rage@@QAE@XZ
+         35   22 00001230 ??1GenericLogger@@UAE@XZ
+         36   23 000015A0 ??1GtaThread@IV@@UAE@XZ
+         37   24 0001AC50 ??1IConfig@@MAE@XZ
+         38   25 00002A00 ??1IConfigService@@UAE@XZ
+         39   26 00002A00 ??1ID3DHookService@@UAE@XZ
+         40   27 00002A00 ??1IKeyboardHookService@@UAE@XZ
+         41   28 0001AC40 ??1IMenu@@MAE@XZ
+         42   29 0001AC30 ??1IMenuRender@@UAE@XZ
+         43   2A 00002A00 ??1IMenuService@@UAE@XZ
+         44   2B 00002A00 ??1IService@@UAE@XZ
+         45   2C 00015A50 ??1NativeFiberThread@@UAE@XZ
+         46   2D 00015E30 ??1NativeThread@@UAE@XZ
+         47   2E 0001AAB0 ??1ScriptThread@@UAE@XZ
+         48   2F 000015A0 ??1scrThread@rage@@UAE@XZ
+         49   30 00001400 ??4Game@@QAEAAV0@ABV0@@Z
+         50   31 00001320 ??4GenericLogger@@QAEAAV0@ABV0@@Z
+         51   32 00001870 ??4GtaThread@IV@@QAEAAV01@ABV01@@Z
+         52   33 00001400 ??4IConfig@@QAEAAV0@ABV0@@Z
+         53   34 00001400 ??4IConfigService@@QAEAAV0@ABV0@@Z
+         54   35 00001400 ??4ID3DDeviceHook@@QAEAAV0@ABV0@@Z
+         55   36 00001400 ??4ID3DHookService@@QAEAAV0@ABV0@@Z
+         56   37 00001400 ??4IKeyboardHookHandler@@QAEAAV0@ABV0@@Z
+         57   38 00001400 ??4IKeyboardHookService@@QAEAAV0@ABV0@@Z
+         58   39 00001400 ??4IMenu@@QAEAAV0@ABV0@@Z
+         59   3A 00001400 ??4IMenuHandler@@QAEAAV0@ABV0@@Z
+         60   3B 00001400 ??4IMenuRender@@QAEAAV0@ABV0@@Z
+         61   3C 00001400 ??4IMenuService@@QAEAAV0@ABV0@@Z
+         62   3D 00001400 ??4IService@@QAEAAV0@ABV0@@Z
+         63   3E 00001400 ??4Log@@QAEAAV0@ABV0@@Z
+         64   3F 00015930 ??4NativeFiberThread@@QAEAAV0@ABV0@@Z
+         65   40 000136A0 ??4NativeThread@@QAEAAV0@ABV0@@Z
+         66   41 00001400 ??4ScriptHookManager@@QAEAAV0@ABV0@@Z
+         67   42 00001320 ??4ScriptThread@@QAEAAV0@ABV0@@Z
+         68   43 00001400 ??4ScriptingHelpers@@QAEAAV0@ABV0@@Z
+         69   44 00001620 ??4scrThread@rage@@QAEAAV01@ABV01@@Z
+         70   45 0003E71C ??_7GenericLogger@@6B@
+         71   46 0003E9CC ??_7GtaThread@IV@@6B@
+         72   47 0003E6D4 ??_7IConfig@@6B@
+         73   48 0003E700 ??_7IConfigService@@6B@
+         74   49 0003E798 ??_7ID3DDeviceHook@@6B@
+         75   4A 0003E7B0 ??_7ID3DHookService@@6B@
+         76   4B 0003EAA0 ??_7IKeyboardHookHandler@@6B@
+         77   4C 0003EAA8 ??_7IKeyboardHookService@@6B@
+         78   4D 0003EA34 ??_7IMenu@@6B@
+         79   4E 0003EA74 ??_7IMenuHandler@@6B@
+         80   4F 0003EA1C ??_7IMenuRender@@6B@
+         81   50 0003EA84 ??_7IMenuService@@6B@
+         82   51 0003E6BC ??_7IService@@6B@
+         83   52 000454B8 ??_7NativeFiberThread@@6B@
+         84   53 000452A0 ??_7NativeThread@@6B@
+         85   54 0003EAD4 ??_7ScriptThread@@6B@
+         86   55 0003E9B4 ??_7scrThread@rage@@6B@
+         87   56 00002910 ?AddItem@IMenu@@QAEXIPBD@Z
+         88   57 000131A0 ?AddLogger@Log@@SAXPAVGenericLogger@@@Z
+         89   58 00001240 ?Debug@GenericLogger@@UAEXPBD@Z
+         90   59 000131E0 ?Debug@Log@@SAXPBDZZ
+         91   5A 000012A0 ?Error@GenericLogger@@UAEXPBD@Z
+         92   5B 00013330 ?Error@Log@@SAXPBDZZ
+         93   5C 000012C0 ?Fatal@GenericLogger@@UAEXPBD@Z
+         94   5D 000133A0 ?Fatal@Log@@SAXPBDZZ
+         95   5E 00015A60 ?FiberStart@NativeFiberThread@@CGXPAX@Z
+         96   5F 00005500 ?GetBase@Game@@SAIXZ
+         97   60 000015B0 ?GetContext@scrThread@rage@@QAEPAUscrThreadContext@2@XZ
+         98   61 0001A930 ?GetController@ScriptHookManager@@SAPAVIScriptHookController@@XZ
+         99   62 000054D0 ?GetGlobalAddress@Game@@SAPAXI@Z
+        100   63 00005510 ?GetInstance@Game@@SAPAVIGameVersion@@XZ
+        101   64 0001A940 ?GetModelHash@ScriptingHelpers@@SA?AW4eModel@Scripting@@PBD@Z
+        102   65 00005330 ?GetNativeAddress@Game@@SAPAXPBD@Z
+        103   66 00005460 ?GetNativeAddressFromAlternateHash@Game@@SAPAXI@Z
+        104   67 000053B0 ?GetNativeAddressFromHash@Game@@SAPAXI@Z
+        105   68 000012E0 ?GetNext@GenericLogger@@QAEPAV1@XZ
+        106   69 0001A7D0 ?GetScriptHookVersion@ScriptHookManager@@SAIXZ
+        107   6A 0001A7E0 ?GetScriptHookVersionIdentifier@ScriptHookManager@@SAPBDXZ
+        108   6B 000054F0 ?GetVersion@Game@@SA?AW4eVersion@1@XZ
+        109   6C 00001260 ?Info@GenericLogger@@UAEXPBD@Z
+        110   6D 00013250 ?Info@Log@@SAXPBDZZ
+        111   6E 00005120 ?Initialize@Game@@SAXW4eVersion@1@@Z
+        112   6F 00015F80 ?InitializeHook@NativeThread@@IAEXPAVGtaThread@IV@@HI@Z
+        113   70 00015FD0 ?IsHooked@NativeThread@@IAE_NXZ
+        114   71 00015CF0 ?IsThreadAlive@NativeFiberThread@@IAE_NXZ
+        115   72 0001ABE0 ?IsThreadAlive@ScriptThread@@IAE_NXZ
+        116   73 00015D00 ?Kill@NativeFiberThread@@UAEXXZ
+        117   74 00016000 ?Kill@NativeThread@@UAEXXZ
+        118   75 0001AC10 ?Kill@ScriptThread@@IAEXXZ
+        119   76 00001200 ?Log@GenericLogger@@EAEXPBD0@Z
+        120   77 00004590 ?OnKill@ScriptThread@@MAEXXZ
+        121   78 00004590 ?OnStart@ScriptThread@@MAEXXZ
+        122   79 0001A8F0 ?RegisterService@ScriptHookManager@@SAXPAVIService@@@Z
+        123   7A 0001A7F0 ?RegisterThread@ScriptHookManager@@SAXPAVNativeThread@@@Z
+        124   7B 0001A810 ?RegisterThread@ScriptHookManager@@SAXPAVNativeThread@@PAUHINSTANCE__@@@Z
+        125   7C 0001A870 ?RegisterThread@ScriptHookManager@@SAXPAVScriptThread@@@Z
+        126   7D 0001A890 ?RegisterThread@ScriptHookManager@@SAXPAVScriptThread@@PAUHINSTANCE__@@@Z
+        127   7E 0001A910 ?RequestService@ScriptHookManager@@SAPAVIService@@PBD@Z
+        128   7F 00015A90 ?Reset@NativeFiberThread@@MAE?AW4eThreadState@GameTypes@@IPAXI@Z
+        129   80 00015ED0 ?Reset@NativeThread@@MAE?AW4eThreadState@GameTypes@@IPAXI@Z
+        130   81 00015B60 ?Run@NativeFiberThread@@MAE?AW4eThreadState@GameTypes@@I@Z
+        131   82 00015F10 ?Run@NativeThread@@MAE?AW4eThreadState@GameTypes@@I@Z
+        132   83 0001AAE0 ?RunScript@ScriptThread@@MAEXXZ
+        133   84 00004590 ?RunTick@NativeFiberThread@@EAEXXZ
+        134   85 00004590 ?RunTick@ScriptThread@@MAEXXZ
+        135   86 00015EB0 ?SetName@NativeThread@@QAEXPAD@Z
+        136   87 0001ABF0 ?SetName@ScriptThread@@IAEXPAD@Z
+        137   88 000012F0 ?SetNext@GenericLogger@@QAEXPAV1@@Z
+        138   89 000028F0 ?SetTitle@IMenu@@QAEXPBD@Z
+        139   8A 00015D50 ?SpeedyInvoke@NativeInvoke@@CAXPAVNativeContext@@I@Z
+        140   8B 00015FE0 ?Start@NativeThread@@UAEXXZ
+        141   8C 0001A850 ?StartThread@ScriptHookManager@@SAXPAVNativeThread@@@Z
+        142   8D 0001A8D0 ?StartThread@ScriptHookManager@@SAXPAVScriptThread@@@Z
+        143   8E 00015CB0 ?TerminateThisScript@NativeFiberThread@@IAEXXZ
+        144   8F 0001ABA0 ?TerminateThisScript@ScriptThread@@IAEXXZ
+        145   90 0001A9E0 ?TerminateThisScript@ScriptingHelpers@@SAXXZ
+        146   91 00015F60 ?Tick@NativeThread@@MAE?AW4eThreadState@GameTypes@@I@Z
+        147   92 0001A830 ?UnregisterThread@ScriptHookManager@@SAXPAVNativeThread@@@Z
+        148   93 0001A8B0 ?UnregisterThread@ScriptHookManager@@SAXPAVScriptThread@@@Z
+        149   94 00015C60 ?Wait@NativeFiberThread@@IAEXI@Z
+        150   95 0001AB50 ?Wait@ScriptThread@@IAEXI@Z
+        151   96 0001A960 ?Wait@ScriptingHelpers@@SAXI@Z
+        152   97 00001280 ?Warn@GenericLogger@@UAEXPBD@Z
+        153   98 000132C0 ?Warn@Log@@SAXPBDZZ
+        154   99 0004FE10 ?m_pLogger@Log@@0PAVGenericLogger@@A
+
+  Summary
+
+       27000 .data
+       11000 .rdata
+        5000 .reloc
+        1000 .rsrc
+       3B000 .text
