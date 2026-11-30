@@ -9,9 +9,6 @@ A native ASI mod that brings animated steering wheels to Grand Theft Auto IV: Co
 - ASI Loader
 - Vehicle models with functional steering wheel support are required
 
-## Credits
-- Threep and Slyde (Cachinho) for creating the Real Inside View (RIV) for GTA IV Pre-CE 
-
 ## Installation
 
 1. Download and extract the latest release.
