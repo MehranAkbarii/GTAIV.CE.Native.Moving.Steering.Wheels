@@ -8,7 +8,7 @@ A native ASI mod that brings animated cars steering wheels to Grand Theft Auto I
 - Vehicle models with functional steering wheel support are required
 
 ## Credits
-- Threep and Slyde (Cachinho) for creating the ScriptHook .NET based Real Inside View (RIV) mod for GTA IV 
+- Threep and Slyde (Cachinho) for creating the ScriptHook .NET based Real Inside View (RIV) for GTA IV 
 
 ## Installation
 1. Download and extract the latest release.
